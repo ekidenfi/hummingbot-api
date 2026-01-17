@@ -105,6 +105,9 @@ from .docker import DockerImage
 from .gateway import (
     GatewayConfig,
     GatewayStatus,
+    CreateWalletRequest,
+    ShowPrivateKeyRequest,
+    SendTransactionRequest,
     GatewayWalletCredential,
     GatewayWalletInfo,
     GatewayBalanceRequest,
@@ -188,6 +191,20 @@ from .archived_bots import (
     ExecutorsResponse,
 )
 
+# Rate Oracle models
+from .rate_oracle import (
+    RateOracleSourceEnum,
+    GlobalTokenConfig,
+    RateOracleSourceConfig,
+    RateOracleConfig,
+    RateOracleConfigResponse,
+    RateOracleConfigUpdateRequest,
+    RateOracleConfigUpdateResponse,
+    RateRequest,
+    RateResponse,
+    SingleRateResponse,
+)
+
 __all__ = [
     # Bot orchestration models
     "BotAction",
@@ -267,6 +284,9 @@ __all__ = [
     # Gateway models
     "GatewayConfig",
     "GatewayStatus",
+    "CreateWalletRequest",
+    "ShowPrivateKeyRequest",
+    "SendTransactionRequest",
     "GatewayWalletCredential",
     "GatewayWalletInfo",
     "GatewayBalanceRequest",
@@ -332,4 +352,15 @@ __all__ = [
     "TradeHistoryResponse",
     "OrderHistoryResponse",
     "ExecutorsResponse",
+    # Rate Oracle models
+    "RateOracleSourceEnum",
+    "GlobalTokenConfig",
+    "RateOracleSourceConfig",
+    "RateOracleConfig",
+    "RateOracleConfigResponse",
+    "RateOracleConfigUpdateRequest",
+    "RateOracleConfigUpdateResponse",
+    "RateRequest",
+    "RateResponse",
+    "SingleRateResponse",
 ]
