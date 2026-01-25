@@ -1,0 +1,22 @@
+id: activity_simulator_0.1
+controller_name: activity_simulator
+controller_type: generic
+
+# Connector settings
+connector_name: ekiden_perpetual
+trading_pair: ETH-USDC
+leverage: 1
+position_mode: ONEWAY
+
+# Order settings
+use_orderbook_prices: true
+max_orderbook_depth: 10
+spread_bps: 10  # fallback if orderbook unavailable
+
+# Size boundaries (quote currency)
+min_order_size_quote: 0.1
+max_order_size_quote: 0.5
+
+# Timing
+order_interval_seconds: 5
+stale_order_seconds: 10
